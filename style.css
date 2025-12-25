@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+.bold{
+    font-size: 50px;
+    margin: 50px;
+    color: rgb(6, 150, 6);
+}
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.nav-links ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+
+
+    
+}
+.nav-links a{
+    text-decoration: none;
+        color: rgb(6, 150, 6);
+        font-size: 20px;
+}
+.hero1{
+        color: rgb(6, 150, 6);
+        padding-bottom: 20px;
+
+}
+.a2{
+    padding-left: 10px;
+    padding-right: 20px;
+}
+.div10{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: white;
+}
+
+.div11a a{
+     text-decoration: none;
+    color:rgb(6, 150, 6);
+}
+.div12{
+    margin-top: 50px;
+}
+.div12 h2{
+    
+    font-size: 30px;
+    margin-bottom: 30px;
+    color:rgb(6, 150, 6);
+
+}
+
+/* section */
+.div20{
+    margin-top: 30px;
+    margin-bottom: 30px;
+display: flex;
+}
+.div22 h3{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.div30{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding-top: 50px;
+    margin-bottom: 50px;
+    
+}
+.div32{
+    background-color: white;
+    border-radius: 10px;
+}
+.div33{
+     border-radius: 10px;
+    background-color: white;
+}
+
+.div40 p{
+    padding-top: 10px;
+}
+.div40 a{
+    text-decoration: none;
+    color: white;
+    background-color: rgb(19, 18, 18);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.footer1{
+    margin-top: 50px;
+    padding-left: 30px;
+    padding-top: 30px;
+    background-color: black;
+    display: flex;
+    justify-content: left;
+    gap: 30px;
+    color: white;
+}
+.footer1 a{
+    text-decoration: none;
+    color: white;
+}
